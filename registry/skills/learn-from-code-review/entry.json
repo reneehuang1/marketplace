@@ -4,7 +4,7 @@
   "type": "skill",
   "name": "Learn from Code Review",
   "tagline": "Distill GitHub PR review feedback into reusable Cline skills and repository rules",
-  "description": "Analyze historical PR review comments with gh, filter noise, cluster recurring feedback into categories, and generate Cline skills (.cline/skills/<domain>/SKILL.md) and repo rules that capture your team's conventions — delivered as a draft PR with cited source PRs.",
+  "description": "Analyze historical PR review comments with gh, filter noise, cluster recurring feedback into categories, and generate Cline skills (.cline/skills/<domain>/SKILL.md) and repo rules that capture your team's conventions \u2014 delivered as a draft PR with cited source PRs.",
   "author": {
     "name": "Cline",
     "url": "https://cline.bot"
@@ -23,6 +23,6 @@
       "--skill",
       "learn-from-code-review"
     ],
-    "notes": "Requires an authenticated gh CLI. Cline-native alternative to the OpenHands learn-from-code-review skill (outputs now target .cline/skills/ and Cline rules)."
+    "notes": "Requires an authenticated gh CLI.cline/skills/ and Cline rules)."
   }
 }

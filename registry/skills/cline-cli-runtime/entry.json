@@ -23,6 +23,6 @@
       "--skill",
       "cline-cli-runtime"
     ],
-    "notes": "Requires the Cline CLI (npm i -g cline). Cline-native alternative to the OpenHands agent-canvas-environment skill."
+    "notes": "Requires the Cline CLI (npm i -g cline)."
   }
 }

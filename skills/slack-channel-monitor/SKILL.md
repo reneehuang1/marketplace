@@ -107,6 +107,3 @@ Rate-limit note: one `conversations.history` per channel per run; keep ≤10 cha
 ## Files
 
 - `templates/poll-prompt.md` — Path B scheduled-agent prompt.
-
----
-Adapted from the OpenHands `slack-channel-monitor` skill (MIT), rebuilt on Cline's Slack connector / `cline schedule` instead of the OpenHands automation backend.

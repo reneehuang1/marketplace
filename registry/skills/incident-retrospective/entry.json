@@ -24,6 +24,6 @@
       "--skill",
       "incident-retrospective"
     ],
-    "notes": "Requires the Slack, Linear, and Notion MCP servers (see the marketplace MCP entries for one-line installs). Cline-native alternative to the OpenHands incident-retrospective skill."
+    "notes": "Requires the Slack, Linear, and Notion MCP servers (see the marketplace MCP entries for one-line installs)."
   }
 }

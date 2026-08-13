@@ -75,6 +75,3 @@ Generate the async standup digest.
 | Digest empty | Lookback window wrong (weekend) or wrong channel IDs — test the MCP query manually |
 | Posting fails | Slack MCP OAuth expired — re-auth the server |
 | Didn't run overnight | Hub host was asleep/off — schedules only fire while the hub runs |
-
----
-Adapted from the OpenHands `slack-standup-digest` skill (MIT), rebuilt on `cline schedule` + Slack MCP instead of the OpenHands automation backend.

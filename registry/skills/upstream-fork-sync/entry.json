@@ -23,6 +23,6 @@
       "--skill",
       "upstream-fork-sync"
     ],
-    "notes": "Requires the Cline CLI hub and git credentials with push access to the fork. Cline-native alternative to the OpenHands upstream-fork-sync skill."
+    "notes": "Requires the Cline CLI hub and git credentials with push access to the fork."
   }
 }

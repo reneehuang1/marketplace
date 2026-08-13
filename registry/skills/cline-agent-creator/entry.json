@@ -23,7 +23,6 @@
       "cline/marketplace",
       "--skill",
       "cline-agent-creator"
-    ],
-    "notes": "Cline-native alternative to the OpenHands agent-creator skill."
+    ]
   }
 }

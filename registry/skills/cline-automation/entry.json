@@ -24,6 +24,6 @@
       "--skill",
       "cline-automation"
     ],
-    "notes": "Scheduled automations require the Cline CLI (npm i -g cline) and run through the local hub daemon. Cline-native alternative to the OpenHands openhands-automation skill."
+    "notes": "Scheduled automations require the Cline CLI (npm i -g cline) and run through the local hub daemon."
   }
 }

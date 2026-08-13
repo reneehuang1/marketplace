@@ -77,6 +77,3 @@ For forks without an always-on host: same prompt, run by
 Idempotent: a clean upstream is a no-op. Fail-safe: failed rebases/verifications leave
 the running version untouched and report for human intervention. Force-push targets the
 fork's working branch only — never upstream.
-
----
-Adapted from the OpenHands `upstream-fork-sync` skill (MIT), rebuilt on `cline schedule` instead of the OpenHands automation backend.

@@ -77,6 +77,3 @@ Include all of this — the delegate knows nothing about your thread:
   `cline connect --stop` are the control surfaces.
 - Session state grows in `~/.cline/data/sessions/`; prune old sessions from
   `cline history` when disk matters.
-
----
-Adapted from the OpenHands `agent-canvas-environment` skill (MIT), rewritten for the Cline CLI/hub runtime.

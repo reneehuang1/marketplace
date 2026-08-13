@@ -23,6 +23,6 @@
       "--skill",
       "slack-standup-digest"
     ],
-    "notes": "Requires the Slack MCP server (marketplace id: slack) and the Cline CLI hub for scheduling. Cline-native alternative to the OpenHands slack-standup-digest skill."
+    "notes": "Requires the Slack MCP server (marketplace id: slack) and the Cline CLI hub for scheduling."
   }
 }

@@ -113,6 +113,3 @@ proposed files. Generated content is a draft — human review is essential.
 
 - For posting structured reviews, see the `github-pr-review` skill.
 - For creating skills by hand, see the `skill-creator` skill (or `cline-agent-creator`).
-
----
-Adapted from the OpenHands `learn-from-code-review` skill (MIT); outputs now target `.cline/skills/` and Cline rules instead of `.openhands/skills/`.

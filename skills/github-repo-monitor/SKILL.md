@@ -88,6 +88,3 @@ Smoke-test: Path A — comment the trigger phrase on a test issue. Path B —
 
 - `templates/cline-repo-monitor.yml` — Path A workflow.
 - `templates/schedule-prompt.md` — Path B scheduled-agent prompt with state handling.
-
----
-Adapted from the OpenHands `github-repo-monitor` skill (MIT), rebuilt on GitHub Actions + headless Cline instead of the OpenHands automation backend.

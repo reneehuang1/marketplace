@@ -32,6 +32,6 @@
         "url": "https://api.slack.com/apps"
       }
     ],
-    "notes": "Socket mode additionally needs an app-level token (xapp-...); webhook mode needs a signing secret and public base URL. Cline-native alternative to the OpenHands slack-channel-monitor skill."
+    "notes": "Socket mode additionally needs an app-level token (xapp-...); webhook mode needs a signing secret and public base URL."
   }
 }

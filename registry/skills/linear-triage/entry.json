@@ -32,6 +32,6 @@
         "url": "https://linear.app/settings/api"
       }
     ],
-    "notes": "Works with the Linear MCP server (marketplace id: linear-mcp). Cline-native alternative to the OpenHands linear-triage skill."
+    "notes": "Works with the Linear MCP server (marketplace id: linear-mcp)."
   }
 }

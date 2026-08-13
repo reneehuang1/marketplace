@@ -31,6 +31,6 @@
         "url": "https://console.anthropic.com/"
       }
     ],
-    "notes": "Generated agents require Node.js 22+. Pairs well with the cline-sdk skill. Cline-native alternative to the OpenHands agent-sdk-builder skill."
+    "notes": "Generated agents require Node.js 22+. Pairs well with the cline-sdk skill."
   }
 }

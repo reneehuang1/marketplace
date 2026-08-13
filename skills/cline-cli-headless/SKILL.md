@@ -131,6 +131,3 @@ cline doctor      # verify the setup
 * Write prompts that end with an explicit, machine-checkable final report.
 * `cline update` keeps the CLI current; pin versions in CI if reproducibility matters.
 
----
-Adapted from the OpenHands `openhands-api` skill (MIT), rewritten for Cline's CLI/SDK surface.
-

@@ -61,6 +61,3 @@ Ask the user if they are ready to generate the implementation. On approval:
 - Configuration through env vars: `ANTHROPIC_API_KEY` (or the chosen provider's key),
   default model `anthropic/claude-sonnet-4-6` overridable via `CLINE_MODEL`.
 - End with run instructions: `node --version` check, `npm install`, `npx tsx agent.ts`.
-
----
-Adapted from the OpenHands `agent-sdk-builder` skill (MIT), retargeted from the OpenHands SDK to the Cline SDK.

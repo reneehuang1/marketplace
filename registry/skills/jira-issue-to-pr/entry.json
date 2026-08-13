@@ -32,6 +32,6 @@
         "url": "https://id.atlassian.com/manage-profile/security/api-tokens"
       }
     ],
-    "notes": "Requires the Cline CLI hub for scheduling, gh auth with repo push access, and either the Atlassian MCP server or a Jira API token. Cline-native alternative to the OpenHands jira-issue-to-pr skill."
+    "notes": "Requires the Cline CLI hub for scheduling, gh auth with repo push access, and either the Atlassian MCP server or a Jira API token."
   }
 }

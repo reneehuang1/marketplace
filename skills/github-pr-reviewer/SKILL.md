@@ -94,6 +94,3 @@ Smoke-test either path before walking away: apply the label to a test PR (Path A
 
 - `templates/cline-pr-review.yml` — the Path A workflow (event-driven).
 - `templates/schedule-prompt.md` — the Path B scheduled-agent prompt with state handling.
-
----
-Adapted from the OpenHands `github-pr-reviewer` skill (MIT), rebuilt on GitHub Actions + headless Cline instead of the OpenHands automation backend.

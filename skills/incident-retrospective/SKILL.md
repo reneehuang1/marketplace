@@ -84,6 +84,3 @@ session when the incident issue updates; the workspace rules hold the retro inst
 ## Files
 
 - `templates/retro-prompt.md` — parameterized retrospective prompt.
-
----
-Adapted from the OpenHands `incident-retrospective` skill (MIT), rebuilt on Cline MCP integrations + `cline schedule`/connectors instead of the OpenHands automation backend.

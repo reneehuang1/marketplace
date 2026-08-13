@@ -23,6 +23,6 @@
       "--skill",
       "cline-cli-headless"
     ],
-    "notes": "Requires the Cline CLI (npm i -g cline). Cline-native alternative to the OpenHands openhands-api skill."
+    "notes": "Requires the Cline CLI (npm i -g cline)."
   }
 }

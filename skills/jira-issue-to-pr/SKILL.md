@@ -87,6 +87,3 @@ in the prompt if the project reuses labels. Once dispatched, a key is permanentl
 
 - `templates/poll-prompt.md` — the scheduled-agent prompt (state, dedup, dispatch).
 - `references/setup.md` — Jira token/MCP setup, GitHub scopes, JQL reference.
-
----
-Adapted from the OpenHands `jira-issue-to-pr` skill (MIT), rebuilt on `cline schedule` + MCP/`gh` instead of the OpenHands automation backend and agent-server API.

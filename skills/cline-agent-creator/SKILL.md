@@ -138,6 +138,3 @@ If the user references an existing skill/agent file, read it first, summarize cu
 behavior, ask what should change, and edit incrementally — do not regenerate the whole
 file unless explicitly asked.
 
----
-Adapted from the OpenHands `agent-creator` skill (MIT), generating Cline skills/SDK agents/teams instead of OpenHands file-based agents.
-

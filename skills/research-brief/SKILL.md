@@ -85,6 +85,3 @@ quality before letting it auto-publish. `cline schedule executions <id>` tracks 
 | Notion write fails | OAuth expired or destination not shared with the integration |
 | Duplicate coverage each run | State file lost — keep `.cline/automation-state/` persistent |
 | Thin briefs | Broaden keywords; switch from built-in fetch to Tavily MCP |
-
----
-Adapted from the OpenHands `research-brief` skill (MIT), rebuilt on `cline schedule` + MCP instead of the OpenHands automation backend.

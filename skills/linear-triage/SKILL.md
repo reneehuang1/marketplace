@@ -86,6 +86,3 @@ Smoke-test with `cline schedule trigger <id>`.
 | Agent can't label | Linear MCP not installed/authed — `cline config mcp` |
 | Duplicate triage comments | Path B state file lost — keep `.cline/automation-state/` persistent |
 | Over-eager auto-apply | Switch charter to suggest mode; humans confirm for a week first |
-
----
-Adapted from the OpenHands `linear-triage` skill (MIT), rebuilt on Cline's Linear connector / `cline schedule` + Linear MCP.

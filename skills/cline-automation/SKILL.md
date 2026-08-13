@@ -141,6 +141,3 @@ See `references/security.md` before deploying anything that handles external inp
 - `references/security.md` — trust boundaries, sender allowlists, least-privilege
   secrets, and command sandboxing for automations.
 
----
-Adapted from the OpenHands `openhands-automation` skill (MIT), rewritten for Cline infrastructure.
-
