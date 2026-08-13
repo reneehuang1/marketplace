@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "slack-channel-monitor",
+  "type": "skill",
+  "name": "Slack Channel Monitor (Cline)",
+  "tagline": "Respond to Slack triggers with the native Cline Slack connector or scheduled polls",
+  "description": "Monitor Slack channels and dispatch Cline when triggered. Preferred path uses the built-in Slack connector (`cline connect slack`, webhook or socket mode) where each Slack thread maps to a persistent Cline session; fallback path polls channels on `cline schedule` with the Slack Web API and a state file.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/slack-channel-monitor",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "slack-channel-monitor"
+    ],
+    "env": [
+      {
+        "name": "SLACK_BOT_TOKEN",
+        "required": true,
+        "description": "Slack bot token (xoxb-...) with channels:history, chat:write, reactions:write scopes",
+        "url": "https://api.slack.com/apps"
+      }
+    ],
+    "notes": "Socket mode additionally needs an app-level token (xapp-...); webhook mode needs a signing secret and public base URL."
+  }
+}

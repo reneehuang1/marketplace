@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "cline-agent-builder",
+  "type": "skill",
+  "name": "Cline Agent Builder",
+  "tagline": "Guided interview that designs and implements a custom agent on the Cline SDK",
+  "description": "Interactive workflow for building custom AI agents with the Cline SDK (@cline/sdk): one-question-at-a-time requirements interview, SDK research, an implementation plan with a visual flow diagram, then working TypeScript code with terminal logging.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/cline-agent-builder",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "cline-agent-builder"
+    ],
+    "env": [
+      {
+        "name": "ANTHROPIC_API_KEY",
+        "required": false,
+        "description": "Provider key for the generated agent (any provider the Cline SDK supports)",
+        "url": "https://console.anthropic.com/"
+      }
+    ],
+    "notes": "Generated agents require Node.js 22+. Pairs well with the cline-sdk skill."
+  }
+}

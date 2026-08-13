@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "github-pr-reviewer",
+  "type": "skill",
+  "name": "GitHub PR Reviewer (Cline)",
+  "tagline": "AI review when a trigger label is applied \u2014 GitHub Actions + headless Cline, or a local cron agent",
+  "description": "Set up automated PR reviews on a configurable label (default cline-review). Event-driven GitHub Actions workflow running the Cline CLI headless (recommended, includes ready-to-adapt workflow template), or a local `cline schedule` polling agent with dedup state. Posts one comprehensive review comment per request.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/github-pr-reviewer",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "github-pr-reviewer"
+    ],
+    "env": [
+      {
+        "name": "ANTHROPIC_API_KEY",
+        "required": true,
+        "description": "Provider API key, stored as a GitHub Actions repo secret (any provider `cline auth` supports)",
+        "url": "https://console.anthropic.com/"
+      }
+    ],
+    "notes": "GitHub access uses the workflow's built-in GITHUB_TOKEN (Path A) or `gh auth` on the host (Path B)."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "jira-issue-to-pr",
+  "type": "skill",
+  "name": "Jira Issue to PR (Cline)",
+  "tagline": "Watch Jira for labeled issues and open GitHub PRs that implement them",
+  "description": "A `cline schedule` agent polls a Jira Cloud project for issues with a configurable label (default create-pr), then clones the repo named in the ticket, implements the change on a branch, runs checks, opens a (draft) GitHub PR, and comments back on the ticket. First-run baseline, processed-key dedup, and per-run caps prevent duplicate work.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/jira-issue-to-pr",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "jira-issue-to-pr"
+    ],
+    "env": [
+      {
+        "name": "JIRA_API_TOKEN",
+        "required": false,
+        "description": "Jira Cloud API token (only if not using the Atlassian MCP server)",
+        "url": "https://id.atlassian.com/manage-profile/security/api-tokens"
+      }
+    ],
+    "notes": "Requires the Cline CLI hub for scheduling, gh auth with repo push access, and either the Atlassian MCP server or a Jira API token."
+  }
+}

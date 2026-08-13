@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "incident-retrospective",
+  "type": "skill",
+  "name": "Incident Retrospective (Cline)",
+  "tagline": "Draft incident retros from Slack + Linear and publish them to Notion",
+  "description": "Draft blameless incident retrospectives: pull the incident timeline from Slack, collect linked follow-ups from Linear, and publish a structured draft (timeline, impact, root-cause hypotheses, action items) to Notion. Runs manually, on `cline schedule`, or via the Linear connector. Uses the official Slack/Linear/Notion MCP servers.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/incident-retrospective",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "incident-retrospective"
+    ],
+    "notes": "Requires the Slack, Linear, and Notion MCP servers (see the marketplace MCP entries for one-line installs)."
+  }
+}
