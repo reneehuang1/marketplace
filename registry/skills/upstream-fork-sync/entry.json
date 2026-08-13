@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "upstream-fork-sync",
+  "type": "skill",
+  "name": "Upstream Fork Sync (Cline)",
+  "tagline": "Nightly rebase of a long-lived fork onto upstream, verified before force-push",
+  "description": "A `cline schedule` agent keeps a long-lived fork current: fetch upstream, rebase local customizations (guided by a plain-language description of intent), run the project's verification command, and force-push the fork branch only on success. Idempotent, fail-safe, and never pushes to upstream.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/upstream-fork-sync",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "upstream-fork-sync"
+    ],
+    "notes": "Requires the Cline CLI hub and git credentials with push access to the fork. Cline-native alternative to the OpenHands upstream-fork-sync skill."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "linear-triage",
+  "type": "skill",
+  "name": "Linear Triage (Cline)",
+  "tagline": "Auto-triage new Linear issues via the Cline Linear connector or scheduled polls",
+  "description": "Triage new Linear issues with Cline: classify against your label taxonomy, suggest priority/owner, flag duplicates, and post a clarifying comment (or auto-apply). Event-driven via the native `cline connect linear` connector, or polling via `cline schedule` + the Linear MCP server.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/linear-triage",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "linear-triage"
+    ],
+    "env": [
+      {
+        "name": "LINEAR_API_KEY",
+        "required": false,
+        "description": "Linear API key for the connector path (webhook signing secret also needed)",
+        "url": "https://linear.app/settings/api"
+      }
+    ],
+    "notes": "Works with the Linear MCP server (marketplace id: linear-mcp). Cline-native alternative to the OpenHands linear-triage skill."
+  }
+}

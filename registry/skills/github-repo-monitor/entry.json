@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "github-repo-monitor",
+  "type": "skill",
+  "name": "GitHub Repo Monitor (Cline)",
+  "tagline": "Respond to trigger-phrase comments on issues and PRs with headless Cline",
+  "description": "Watch a GitHub repository and dispatch Cline when a configurable phrase (default @cline) appears in an issue or PR comment: acknowledge, investigate with full repo context, and post results to the thread. Event-driven GitHub Actions workflow (recommended) or local `cline schedule` poll with state-file dedup.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/github-repo-monitor",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "github-repo-monitor"
+    ],
+    "env": [
+      {
+        "name": "OPENROUTER_API_KEY",
+        "required": true,
+        "description": "Provider API key, stored as a GitHub Actions repo secret (any provider `cline auth` supports)",
+        "url": "https://openrouter.ai/keys"
+      }
+    ],
+    "notes": "GitHub access uses the workflow's built-in GITHUB_TOKEN (Path A) or `gh auth` on the host (Path B). Cline-native alternative to the OpenHands github-repo-monitor skill."
+  }
+}

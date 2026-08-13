@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "learn-from-code-review",
+  "type": "skill",
+  "name": "Learn from Code Review",
+  "tagline": "Distill GitHub PR review feedback into reusable Cline skills and repository rules",
+  "description": "Analyze historical PR review comments with gh, filter noise, cluster recurring feedback into categories, and generate Cline skills (.cline/skills/<domain>/SKILL.md) and repo rules that capture your team's conventions — delivered as a draft PR with cited source PRs.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/learn-from-code-review",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "learn-from-code-review"
+    ],
+    "notes": "Requires an authenticated gh CLI. Cline-native alternative to the OpenHands learn-from-code-review skill (outputs now target .cline/skills/ and Cline rules)."
+  }
+}

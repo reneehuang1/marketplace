@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "slack-standup-digest",
+  "type": "skill",
+  "name": "Slack Standup Digest (Cline)",
+  "tagline": "Scheduled async standup digests from your Slack channels",
+  "description": "A `cline schedule` agent scans selected Slack channels each workday morning via the Slack MCP server, groups updates by project with shipped/active/blocker/decision sections, and posts the digest to a target channel (or saves a draft for review).",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/slack-standup-digest",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "productivity"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "slack-standup-digest"
+    ],
+    "notes": "Requires the Slack MCP server (marketplace id: slack) and the Cline CLI hub for scheduling. Cline-native alternative to the OpenHands slack-standup-digest skill."
+  }
+}

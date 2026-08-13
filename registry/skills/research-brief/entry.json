@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "research-brief",
+  "type": "skill",
+  "name": "Research Brief (Cline)",
+  "tagline": "Recurring web research briefs published to Notion on a schedule",
+  "description": "A `cline schedule` agent researches a topic on a cadence (daily/weekly/bi-weekly) using the Tavily MCP (or built-in web fetch) and publishes a cited brief — executive summary, key findings, implications, recommended actions, sources — to Notion. Supports draft-first review mode.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/research-brief",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "research",
+    "productivity"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "research-brief"
+    ],
+    "env": [
+      {
+        "name": "TAVILY_API_KEY",
+        "required": false,
+        "description": "Tavily search key for the research MCP (built-in web fetch works for light research)",
+        "url": "https://tavily.com/"
+      }
+    ],
+    "notes": "Requires the Notion MCP server (marketplace id: notion) and the Cline CLI hub for scheduling. Cline-native alternative to the OpenHands research-brief skill."
+  }
+}

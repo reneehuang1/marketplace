@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "cline-agent-creator",
+  "type": "skill",
+  "name": "Cline Agent Creator",
+  "tagline": "Interview-driven creation of Cline skills, SDK agents, and agent teams",
+  "description": "Structured interview that designs a production-ready agent behavior and generates the right Cline artifact: a project/global skill (.cline/skills/<name>/SKILL.md), an @cline/sdk agent script, or an agent-team setup. Enforces classification, concrete output templates, and confirmation before generating.",
+  "author": {
+    "name": "Cline",
+    "url": "https://cline.bot"
+  },
+  "homepage": "https://github.com/cline/marketplace/tree/main/skills/cline-agent-creator",
+  "repo": "https://github.com/cline/marketplace",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cline/marketplace",
+      "--skill",
+      "cline-agent-creator"
+    ],
+    "notes": "Cline-native alternative to the OpenHands agent-creator skill."
+  }
+}
